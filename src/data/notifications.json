@@ -1,0 +1,90 @@
+[
+  {
+    "id": "notif_1",
+    "userId": "usr_stu_1",
+    "role": "student",
+    "title": "Interview Scheduled!",
+    "message": "TechNova Solutions has scheduled Technical Round 1 for 'Frontend Developer (React)' on Sep 15 at 10:30 AM IST.",
+    "type": "interview",
+    "link": "/student/interviews",
+    "isRead": false,
+    "timestamp": "2 hours ago"
+  },
+  {
+    "id": "notif_2",
+    "userId": "usr_stu_1",
+    "role": "student",
+    "title": "Application Shortlisted",
+    "message": "Your profile has been shortlisted by CloudPeak Technologies for 'Cloud Operations Associate'.",
+    "type": "application",
+    "link": "/student/applications",
+    "isRead": false,
+    "timestamp": "1 day ago"
+  },
+  {
+    "id": "notif_3",
+    "userId": "usr_stu_1",
+    "role": "student",
+    "title": "New Job Posted",
+    "message": "Microsoft India just posted a new opening: 'Software Engineer (Full Stack)' - ₹18.0 - ₹25.0 LPA.",
+    "type": "job",
+    "link": "/jobs/job_11",
+    "isRead": true,
+    "timestamp": "3 days ago"
+  },
+  {
+    "id": "notif_4",
+    "userId": "usr_stu_1",
+    "role": "student",
+    "title": "New Company Added",
+    "message": "Aether Dynamics has joined the JobSphere campus recruitment drive.",
+    "type": "company",
+    "link": "/companies/comp_11",
+    "isRead": true,
+    "timestamp": "5 days ago"
+  },
+  {
+    "id": "notif_5",
+    "userId": "usr_rec_1",
+    "role": "recruiter",
+    "title": "New Applicant Registered",
+    "message": "Aarav Sharma has submitted an application for 'Frontend Developer (React)'.",
+    "type": "application",
+    "link": "/recruiter/applicants",
+    "isRead": false,
+    "timestamp": "3 hours ago"
+  },
+  {
+    "id": "notif_6",
+    "userId": "usr_rec_1",
+    "role": "recruiter",
+    "title": "Job Posting Live",
+    "message": "Your job post 'QA Automation Engineer' was verified and is now live to all campus students.",
+    "type": "job",
+    "link": "/recruiter/jobs",
+    "isRead": true,
+    "timestamp": "2 days ago"
+  },
+  {
+    "id": "notif_7",
+    "userId": "usr_adm_1",
+    "role": "admin",
+    "title": "New Company Registration",
+    "message": "Aether Dynamics submitted company registration awaiting administrative verification.",
+    "type": "system",
+    "link": "/admin/companies",
+    "isRead": false,
+    "timestamp": "4 hours ago"
+  },
+  {
+    "id": "notif_8",
+    "userId": "usr_adm_1",
+    "role": "admin",
+    "title": "Placement Milestone",
+    "message": "Campus placements crossed 150 students with the latest Microsoft PPO conversions!",
+    "type": "system",
+    "link": "/admin/analytics",
+    "isRead": true,
+    "timestamp": "1 day ago"
+  }
+]

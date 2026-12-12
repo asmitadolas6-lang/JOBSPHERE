@@ -1,0 +1,66 @@
+[
+  {
+    "id": "usr_stu_1",
+    "name": "Aarav Sharma",
+    "email": "student@jobsphere.com",
+    "password": "student123",
+    "role": "student",
+    "phone": "+91 98765 43210",
+    "avatar": "/images/students/student1.jpg",
+    "status": "active",
+    "studentId": "stu_1",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": "usr_rec_1",
+    "name": "Priya Deshmukh",
+    "email": "recruiter@jobsphere.com",
+    "password": "recruiter123",
+    "role": "recruiter",
+    "phone": "+91 98230 11223",
+    "avatar": "/images/companies/technova.png",
+    "companyId": "comp_1",
+    "companyName": "TechNova Solutions",
+    "designation": "Head of Campus Talent Acquisition",
+    "status": "active",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "id": "usr_adm_1",
+    "name": "Dr. Rajesh Kulkarni",
+    "email": "admin@jobsphere.com",
+    "password": "admin123",
+    "role": "admin",
+    "phone": "+91 94220 55667",
+    "avatar": "/images/logo/admin-avatar.png",
+    "designation": "Dean of Training & Placement",
+    "status": "active",
+    "createdAt": "2026-06-01"
+  },
+  {
+    "id": "usr_stu_2",
+    "name": "Ananya Patel",
+    "email": "ananya.patel@jobsphere.com",
+    "password": "student123",
+    "role": "student",
+    "phone": "+91 97123 45678",
+    "avatar": "/images/students/student2.jpg",
+    "status": "active",
+    "studentId": "stu_2",
+    "createdAt": "2026-08-05"
+  },
+  {
+    "id": "usr_rec_2",
+    "name": "Vikram Malhotra",
+    "email": "vikram@cloudpeak.io",
+    "password": "recruiter123",
+    "role": "recruiter",
+    "phone": "+91 99887 76655",
+    "avatar": "/images/companies/cloudpeak.png",
+    "companyId": "comp_2",
+    "companyName": "CloudPeak Technologies",
+    "designation": "Senior Technical Recruiter",
+    "status": "active",
+    "createdAt": "2026-07-20"
+  }
+]

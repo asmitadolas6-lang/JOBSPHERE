@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none">
+  <defs>
+    <linearGradient id="iaLogoGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E4ED8" />
+      <stop offset="1" stop-color="#0A1F44" />
+    </linearGradient>
+    <linearGradient id="iaAccentGrad" x1="16" y1="12" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E63946" />
+      <stop offset="1" stop-color="#FF6B6B" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon Mark: Modern Interview Dialogue / Candidate Elevation Mark -->
+  <rect x="4" y="4" width="48" height="48" rx="12" fill="url(#iaLogoGrad)" />
+  <path d="M18 19 H38 A3 3 0 0 1 41 22 V32 A3 3 0 0 1 38 35 H25 L19 39 V35 H18 A3 3 0 0 1 15 32 V22 A3 3 0 0 1 18 19 Z" fill="rgba(255,255,255,0.18)" />
+  <circle cx="23" cy="27" r="2.5" fill="#FFFFFF" />
+  <circle cx="29" cy="27" r="2.5" fill="#FFFFFF" />
+  <circle cx="35" cy="27" r="2.5" fill="url(#iaAccentGrad)" />
+  <path d="M30 16 L35 11 M35 11 H31 M35 11 V15" stroke="url(#iaAccentGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Typography -->
+  <text x="64" y="32" font-family="'Plus Jakarta Sans', Inter, -apple-system, sans-serif" font-weight="800" font-size="22" fill="#0A1F44" letter-spacing="-0.5">Interview<tspan fill="#1E4ED8">Assist</tspan></text>
+  <text x="65" y="45" font-family="'Plus Jakarta Sans', Inter, -apple-system, sans-serif" font-weight="600" font-size="8.5" fill="#E63946" letter-spacing="1.5">CAREER &amp; PLACEMENT PLATFORM</text>
+</svg>

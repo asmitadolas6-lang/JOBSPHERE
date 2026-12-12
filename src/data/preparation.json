@@ -1,0 +1,256 @@
+{
+  "sections": [
+    {
+      "id": "aptitude",
+      "title": "Aptitude Preparation",
+      "description": "Master Quantitative, Logical Reasoning, and Verbal Ability tests required by TCS NQT, Infosys, Cognizant, and Wipro.",
+      "icon": "Calculator",
+      "topics": [
+        {
+          "name": "Quantitative Aptitude",
+          "subtopics": ["Percentages & Profit/Loss", "Time, Speed & Distance", "Permutations & Combinations", "Probability", "Ratio & Proportions", "Work & Wages"],
+          "tips": [
+            "Memorize squares up to 30, cubes up to 20, and reciprocals (1/2 to 1/12) for lightning-fast calculations.",
+            "Always eliminate obviously incorrect options before calculating the exact figure.",
+            "Allocate 60 seconds maximum per question during company online rounds."
+          ]
+        },
+        {
+          "name": "Logical Reasoning",
+          "subtopics": ["Blood Relations", "Seating Arrangements (Linear & Circular)", "Syllogisms", "Coding-Decoding", "Data Sufficiency", "Direction Sense"],
+          "tips": [
+            "Draw clear diagrams for seating arrangements and family trees rather than mental tracking.",
+            "In syllogisms, use standard Venn diagram intersection rules."
+          ]
+        },
+        {
+          "name": "Verbal Ability",
+          "subtopics": ["Reading Comprehension", "Sentence Correction / Spotting Errors", "Para Jumbles", "Vocabulary & Synonyms", "Idioms & Phrases"],
+          "tips": [
+            "Read the questions before reading long comprehension passages to spot keywords.",
+            "Review subject-verb agreement and conditional tense rules regularly."
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "apt_q1",
+          "category": "Quantitative",
+          "question": "A train 240 m long passes a pole in 24 seconds. How long will it take to pass a platform 650 m long?",
+          "options": ["65 seconds", "89 seconds", "100 seconds", "150 seconds"],
+          "answer": "89 seconds",
+          "explanation": "Speed of train = 240 / 24 = 10 m/s. Total distance to cross platform = 240 + 650 = 890 m. Time required = 890 / 10 = 89 seconds."
+        },
+        {
+          "id": "apt_q2",
+          "category": "Logical",
+          "question": "Pointing to a photograph, Rohit said, 'She is the daughter of my grandfather's only son.' How is Rohit related to the girl in the photograph?",
+          "options": ["Cousin", "Brother", "Uncle", "Father"],
+          "answer": "Brother",
+          "explanation": "Rohit's grandfather's only son is Rohit's father. The daughter of Rohit's father is Rohit's sister. Therefore, Rohit is her brother."
+        },
+        {
+          "id": "apt_q3",
+          "category": "Verbal",
+          "question": "Identify the grammatically correct sentence:",
+          "options": [
+            "Neither the manager nor the employees was present.",
+            "Neither the manager nor the employees were present.",
+            "Neither the manager or the employees was present.",
+            "Neither the manager nor the employees has been present."
+          ],
+          "answer": "Neither the manager nor the employees were present.",
+          "explanation": "When subject elements are joined by 'neither... nor', the verb agrees with the closer subject ('employees' is plural, hence 'were')."
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Technical Preparation",
+      "description": "Crack technical rounds with core CS fundamental modules: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, and System Design.",
+      "icon": "Code",
+      "topics": [
+        {
+          "name": "Data Structures & Algorithms (DSA)",
+          "subtopics": ["Arrays & Two Pointers", "Hashing & HashMaps", "Linked Lists & Fast/Slow Pointers", "Trees & Binary Search Trees", "Graphs (BFS/DFS)", "Dynamic Programming"],
+          "tips": [
+            "Always state brute force time complexity before optimizing to O(N) or O(log N).",
+            "Handle edge cases explicitly: null inputs, empty arrays, single-element collections, and integer overflow.",
+            "Speak your thoughts out loud during live coding rounds so the interviewer can follow your thought process."
+          ]
+        },
+        {
+          "name": "Object-Oriented Programming (OOP)",
+          "subtopics": ["Encapsulation", "Abstraction", "Inheritance", "Polymorphism (Compile-time vs Runtime)", "SOLID Principles"],
+          "tips": [
+            "Provide real-world engineering analogies (e.g., Payment Gateway interface with Stripe & PayPal implementations).",
+            "Be ready to differentiate between Abstract Classes and Interfaces in Java/C++."
+          ]
+        },
+        {
+          "name": "Database Management Systems (DBMS)",
+          "subtopics": ["ACID Properties", "Normalization (1NF, 2NF, 3NF, BCNF)", "Indexing (B-Trees vs Hash Indexes)", "SQL Joins (INNER, LEFT, RIGHT, FULL)", "Transactions & Locks"],
+          "tips": [
+            "Practice writing SQL queries for finding Nth highest salary and correlated subqueries.",
+            "Understand why indexing speeds up reads but slightly slows down insert/update writes."
+          ]
+        },
+        {
+          "name": "Operating Systems & Networking",
+          "subtopics": ["Process vs Thread", "Deadlock Conditions & Prevention", "Virtual Memory & Paging", "OSI Model & TCP/IP 3-Way Handshake", "DNS Resolution Process"],
+          "tips": [
+            "Know the 4 Coffman conditions for deadlock: Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait.",
+            "Explain TCP reliability mechanisms (ACKs, sequence numbers, window sizing)."
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "tech_q1",
+          "category": "DSA",
+          "question": "What is the worst-case time complexity of QuickSort and how can it be avoided?",
+          "options": ["O(N log N) using divide & conquer", "O(N^2) when array is already sorted; avoid by randomized pivot selection", "O(N) with dual pivots", "O(log N) in balanced arrays"],
+          "answer": "O(N^2) when array is already sorted; avoid by randomized pivot selection",
+          "explanation": "If the chosen pivot is always the smallest or largest element (such as in sorted arrays with last element as pivot), partitions become skewed of size 1 and N-1, degrading to O(N^2). Randomized pivot or median-of-three mitigates this."
+        },
+        {
+          "id": "tech_q2",
+          "category": "DBMS",
+          "question": "What does the 'I' in ACID properties stand for, and what does it ensure?",
+          "options": ["Integrity - ensures constraints are satisfied", "Isolation - ensures concurrent transactions do not interfere with each other", "Indexability - ensures rapid indexing", "Immutability - prevents modification of records"],
+          "answer": "Isolation - ensures concurrent transactions do not interfere with each other",
+          "explanation": "Isolation guarantees that the concurrent execution of transactions results in a system state that would be obtained if transactions were executed sequentially."
+        },
+        {
+          "id": "tech_q3",
+          "category": "OOP",
+          "question": "Which principle states that subclasses should be substitutable for their base class without altering program correctness?",
+          "options": ["Single Responsibility Principle", "Open/Closed Principle", "Liskov Substitution Principle", "Interface Segregation Principle"],
+          "answer": "Liskov Substitution Principle",
+          "explanation": "Liskov Substitution Principle (the 'L' in SOLID) guarantees that objects of a superclass shall be replaceable with objects of its subclasses without breaking application logic."
+        }
+      ]
+    },
+    {
+      "id": "hr",
+      "title": "HR Interview Preparation",
+      "description": "Master behavioral and situational interviews using the STAR method (Situation, Task, Action, Result) for top product & consulting firms.",
+      "icon": "Users",
+      "topics": [
+        {
+          "name": "The STAR Method Framework",
+          "subtopics": [
+            "Situation: Set the scene and describe the specific challenge or context.",
+            "Task: Explain your exact responsibility and what was expected of you.",
+            "Action: Describe the precise steps, technologies, and interpersonal decisions you took.",
+            "Result: Quantify outcomes with numbers (e.g., 'reduced latency by 35%', 'delivered 2 days ahead of schedule')."
+          ],
+          "tips": [
+            "Keep the 'Situation' and 'Task' under 30% of your answer; devote 70% to your 'Action' and 'Result'.",
+            "Always speak in the first person ('I researched', 'I designed') rather than vague team statements."
+          ]
+        },
+        {
+          "name": "Classic Behavioral Questions",
+          "subtopics": [
+            "Tell me about yourself (60-90 second elevator pitch)",
+            "Why do you want to join our company?",
+            "Describe a time you faced conflict in a team project and how you resolved it.",
+            "What are your greatest strengths and genuine areas of improvement?",
+            "Where do you see yourself in 3 to 5 years?"
+          ],
+          "tips": [
+            "Never say 'I have no weaknesses'; mention a real technical or process gap you are actively actively improving.",
+            "Research the company's recent news, core values, and product lines before the interview."
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "hr_q1",
+          "category": "Behavioral",
+          "question": "How should you structure your response to 'Tell me about yourself'?",
+          "options": [
+            "Recite your full school history, hobbies, and personal family background.",
+            "Present: Current academic focus & skills -> Past: Practical project or internship achievements -> Future: Why this company aligns with your trajectory.",
+            "Simply state your CGPA and college name.",
+            "Ask the interviewer to read your resume instead."
+          ],
+          "answer": "Present: Current academic focus & skills -> Past: Practical project or internship achievements -> Future: Why this company aligns with your trajectory.",
+          "explanation": "The 'Present-Past-Future' framework keeps your elevator pitch engaging, professional, and directly focused on the value you bring to the recruiter's team."
+        }
+      ]
+    },
+    {
+      "id": "resume",
+      "title": "Resume Best Practices",
+      "description": "Guidelines for crafting a clean, ATS-compliant, recruiter-friendly one-page technical resume.",
+      "icon": "FileText",
+      "topics": [
+        {
+          "name": "Essential Resume Rules",
+          "subtopics": [
+            "Stick strictly to a 1-page format for campus placements.",
+            "Use standard fonts (Inter, Arial, Calibri, Garamond) between 10pt and 11.5pt.",
+            "Use consistent bullet points starting with strong action verbs (Engineered, Architected, Optimized, Streamlined).",
+            "Include live GitHub repository links and hosted demo URLs for key projects.",
+            "Quantify impact wherever possible: mention users, percentages, data sizes, and speedups."
+          ],
+          "tips": [
+            "Avoid multi-column tables, graphics, progress bars, or skill star ratings that confuse applicant tracking systems.",
+            "Save your file with a clean standard filename: FirstName_LastName_Resume.pdf."
+          ]
+        }
+      ],
+      "practiceQuestions": []
+    },
+    {
+      "id": "mock",
+      "title": "Mock Interview Questions",
+      "description": "Frequently asked questions across real campus drives categorized by tier and round.",
+      "icon": "HelpCircle",
+      "topics": [],
+      "practiceQuestions": [
+        {
+          "id": "mock_q1",
+          "category": "Web Engineering",
+          "question": "Explain the difference between Virtual DOM and Real DOM in React.",
+          "options": [
+            "Virtual DOM is stored in the cloud, while Real DOM is local.",
+            "Virtual DOM is an in-memory lightweight representation of the real DOM. React diffs changes and batch-updates the real DOM efficiently.",
+            "Real DOM only renders HTML, while Virtual DOM renders CSS.",
+            "There is no difference; both update at identical 60 FPS speeds."
+          ],
+          "answer": "Virtual DOM is an in-memory lightweight representation of the real DOM. React diffs changes and batch-updates the real DOM efficiently.",
+          "explanation": "Manipulating the real browser DOM directly is slow because it causes browser reflow and repaint. React compares the previous Virtual DOM tree with the new one (Reconciliation) and computes minimal required DOM mutations."
+        },
+        {
+          "id": "mock_q2",
+          "category": "Core CS",
+          "question": "What is the difference between a Process and a Thread?",
+          "options": [
+            "A process is an execution unit inside a thread.",
+            "A process has its own dedicated address space in memory; threads within the same process share the process's code, data, and resources.",
+            "Threads run on hardware, processes run only in software.",
+            "Processes cannot communicate with other processes."
+          ],
+          "answer": "A process has its own dedicated address space in memory; threads within the same process share the process's code, data, and resources.",
+          "explanation": "Processes are independent execution units created by the OS with isolated memory. Threads (lightweight processes) exist within a process and share heap memory, open file descriptors, and global variables."
+        },
+        {
+          "id": "mock_q3",
+          "category": "Databases",
+          "question": "When should you use a Non-Clustered index over a Clustered index in SQL?",
+          "options": [
+            "A table can have multiple Non-Clustered indexes for frequently searched columns, but only one Clustered index because it dictates physical row order.",
+            "Non-clustered indexes are strictly for primary keys.",
+            "Clustered indexes cannot be used on numerical columns.",
+            "Never; clustered indexes are always superior."
+          ],
+          "answer": "A table can have multiple Non-Clustered indexes for frequently searched columns, but only one Clustered index because it dictates physical row order.",
+          "explanation": "Since physical data rows can only be ordered in one way on disk, there can be only one Clustered index per table. Non-clustered indexes maintain a separate lookup pointer structure and can be created on multiple query columns."
+        }
+      ]
+    }
+  ]
+}

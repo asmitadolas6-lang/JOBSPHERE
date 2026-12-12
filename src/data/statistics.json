@@ -1,0 +1,49 @@
+{
+  "summary": {
+    "totalStudents": 524,
+    "totalCompanies": 52,
+    "totalJobsPosted": 218,
+    "studentsPlaced": 158,
+    "placementRate": 78.4,
+    "averagePackageLPA": 8.45,
+    "highestPackageLPA": 30.0,
+    "totalApplications": 1240,
+    "interviewsScheduled": 340
+  },
+  "branchWisePlacement": [
+    { "branch": "Computer Science (CSE)", "total": 180, "placed": 162, "rate": 90.0, "avgPackage": 9.8 },
+    { "branch": "Information Tech (IT)", "total": 140, "placed": 122, "rate": 87.1, "avgPackage": 9.2 },
+    { "branch": "Electronics (ECE)", "total": 110, "placed": 84, "rate": 76.3, "avgPackage": 7.4 },
+    { "branch": "AI & Data Science (AIDS)", "total": 64, "placed": 52, "rate": 81.2, "avgPackage": 8.9 },
+    { "branch": "Mechanical / Others", "total": 30, "placed": 18, "rate": 60.0, "avgPackage": 5.8 }
+  ],
+  "salaryDistribution": [
+    { "bracket": "3.5 - 6 LPA", "count": 52, "percentage": 32.9 },
+    { "bracket": "6 - 10 LPA", "count": 64, "percentage": 40.5 },
+    { "bracket": "10 - 18 LPA", "count": 28, "percentage": 17.7 },
+    { "bracket": "18 - 30 LPA", "count": 14, "percentage": 8.9 }
+  ],
+  "topRecruiters": [
+    { "company": "Tata Consultancy Services", "hired": 32, "avgLPA": 5.2 },
+    { "company": "Infosys Technologies", "hired": 26, "avgLPA": 6.8 },
+    { "company": "TechNova Solutions", "hired": 18, "avgLPA": 8.2 },
+    { "company": "Cognizant Technology", "hired": 16, "avgLPA": 5.5 },
+    { "company": "Wipro Digital", "hired": 14, "avgLPA": 5.0 },
+    { "company": "CloudPeak Technologies", "hired": 12, "avgLPA": 7.8 },
+    { "company": "Microsoft India", "hired": 8, "avgLPA": 22.5 },
+    { "company": "Google India", "hired": 4, "avgLPA": 26.0 }
+  ],
+  "monthlyApplicationsTrend": [
+    { "month": "May", "applications": 110, "interviews": 25, "offers": 12 },
+    { "month": "Jun", "applications": 185, "interviews": 48, "offers": 24 },
+    { "month": "Jul", "applications": 320, "interviews": 85, "offers": 42 },
+    { "month": "Aug", "applications": 410, "interviews": 120, "offers": 56 },
+    { "month": "Sep", "applications": 215, "interviews": 62, "offers": 24 }
+  ],
+  "funnelMetrics": [
+    { "stage": "Applications Submitted", "count": 1240, "percentage": 100 },
+    { "stage": "Profiles Shortlisted", "count": 580, "percentage": 46.7 },
+    { "stage": "Interviews Conducted", "count": 340, "percentage": 27.4 },
+    { "stage": "Final Selections / Offers", "count": 158, "percentage": 12.7 }
+  ]
+}

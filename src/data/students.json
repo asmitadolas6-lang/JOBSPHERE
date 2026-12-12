@@ -1,0 +1,338 @@
+[
+  {
+    "id": "stu_1",
+    "name": "Aarav Sharma",
+    "email": "student@jobsphere.com",
+    "phone": "+91 98765 43210",
+    "photo": "/images/students/student1.jpg",
+    "college": "Government College of Engineering",
+    "course": "B.Tech",
+    "branch": "Computer Science & Engineering",
+    "graduationYear": 2026,
+    "cgpa": 8.85,
+    "percentage": 84.5,
+    "skills": ["React", "JavaScript", "Node.js", "Python", "SQL", "Git", "HTML5", "CSS3"],
+    "experience": "Frontend Development Intern at AlphaTech (June - Aug 2025)",
+    "projects": [
+      {
+        "title": "Decentralized Voting DApp",
+        "description": "Secure digital voting portal built with React and Web3 smart contracts.",
+        "technologies": ["React", "Solidity", "Node.js"]
+      },
+      {
+        "title": "Campus Resource Manager",
+        "description": "Room and equipment booking portal used by 2,000+ college students.",
+        "technologies": ["React", "PostgreSQL", "Express"]
+      }
+    ],
+    "certifications": [
+      { "name": "Meta Front-End Developer Professional", "issuer": "Coursera", "year": "2025" },
+      { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "year": "2025" }
+    ],
+    "resumeFileName": "Aarav_Sharma_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Aarav_Sharma_Resume.pdf",
+    "resumeFileSize": "184 KB",
+    "resumeUpdated": "2026-08-20",
+    "placementStatus": "In Process",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  },
+  {
+    "id": "stu_2",
+    "name": "Ananya Patel",
+    "email": "ananya.patel@jobsphere.com",
+    "phone": "+91 97123 45678",
+    "photo": "/images/students/student2.jpg",
+    "college": "Pune Institute of Computer Technology",
+    "course": "B.Tech",
+    "branch": "Information Technology",
+    "graduationYear": 2026,
+    "cgpa": 9.24,
+    "percentage": 88.0,
+    "skills": ["Java", "Spring Boot", "Docker", "Kubernetes", "AWS", "MySQL", "Algorithms"],
+    "experience": "Backend Engineering Intern at CloudPeak Technologies (Summer 2025)",
+    "projects": [
+      {
+        "title": "High-Throughput Log Aggregator",
+        "description": "Distributed log ingestion worker handling 5,000 events/sec.",
+        "technologies": ["Java", "Kafka", "Docker"]
+      }
+    ],
+    "certifications": [
+      { "name": "Oracle Certified Associate Java SE 8", "issuer": "Oracle", "year": "2024" }
+    ],
+    "resumeFileName": "Ananya_Patel_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Ananya_Patel_Resume.pdf",
+    "resumeFileSize": "210 KB",
+    "resumeUpdated": "2026-08-15",
+    "placementStatus": "Placed",
+    "placedCompany": "Microsoft India",
+    "placedPackage": "₹21.5 LPA",
+    "status": "Active"
+  },
+  {
+    "id": "stu_3",
+    "name": "Rohan Deshmukh",
+    "email": "rohan.deshmukh@jobsphere.com",
+    "phone": "+91 91234 56789",
+    "photo": "/images/students/student3.jpg",
+    "college": "Vishwakarma Institute of Technology",
+    "course": "B.Tech",
+    "branch": "Computer Science & Engineering",
+    "graduationYear": 2026,
+    "cgpa": 8.40,
+    "percentage": 80.2,
+    "skills": ["Python", "SQL", "Pandas", "Power BI", "Tableau", "Machine Learning"],
+    "experience": "Data Analyst Trainee at FinEdge Analytics (4 months)",
+    "projects": [
+      {
+        "title": "E-Commerce Customer Churn Predictor",
+        "description": "Random forest classification pipeline predicting churn with 89% accuracy.",
+        "technologies": ["Python", "Scikit-Learn", "Streamlit"]
+      }
+    ],
+    "certifications": [
+      { "name": "Google Data Analytics Professional Certificate", "issuer": "Google", "year": "2025" }
+    ],
+    "resumeFileName": "Rohan_Deshmukh_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Rohan_Deshmukh_Resume.pdf",
+    "resumeFileSize": "195 KB",
+    "resumeUpdated": "2026-08-22",
+    "placementStatus": "In Process",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  },
+  {
+    "id": "stu_4",
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@jobsphere.com",
+    "phone": "+91 93456 78901",
+    "photo": "/images/students/student4.jpg",
+    "college": "College of Engineering, Pune (COEP)",
+    "course": "B.Tech",
+    "branch": "Electronics & Telecommunication",
+    "graduationYear": 2026,
+    "cgpa": 9.12,
+    "percentage": 86.5,
+    "skills": ["C++", "Embedded Systems", "Linux", "IoT", "Python", "Data Structures"],
+    "experience": "IoT Hardware Intern at SmartAgri Solutions (June - July 2025)",
+    "projects": [
+      {
+        "title": "Automated Greenhouse Monitor",
+        "description": "ESP32 based mesh network monitoring soil humidity and temperature.",
+        "technologies": ["C++", "ESP32", "MQTT"]
+      }
+    ],
+    "certifications": [
+      { "name": "Arm Embedded Systems Certificate", "issuer": "Arm", "year": "2024" }
+    ],
+    "resumeFileName": "Sneha_Kulkarni_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Sneha_Kulkarni_Resume.pdf",
+    "resumeFileSize": "178 KB",
+    "resumeUpdated": "2026-08-10",
+    "placementStatus": "Placed",
+    "placedCompany": "Tata Consultancy Services (TCS)",
+    "placedPackage": "₹7.2 LPA",
+    "status": "Active"
+  },
+  {
+    "id": "stu_5",
+    "name": "Karthik Nair",
+    "email": "karthik.nair@jobsphere.com",
+    "phone": "+91 94567 89012",
+    "photo": "/images/students/student5.jpg",
+    "college": "National Institute of Technology Karnataka",
+    "course": "B.Tech",
+    "branch": "Computer Science & Engineering",
+    "graduationYear": 2026,
+    "cgpa": 9.45,
+    "percentage": 91.0,
+    "skills": ["C++", "Algorithms", "Competitive Programming", "System Design", "Go"],
+    "experience": "Software Engineering Intern at Google (Summer 2025)",
+    "projects": [
+      {
+        "title": "Distributed Key-Value Store",
+        "description": "Raft consensus implementation in Go with persistent disk storage.",
+        "technologies": ["Go", "Raft", "gRPC"]
+      }
+    ],
+    "certifications": [
+      { "name": "Codeforces Candidate Master (Rating 1940)", "issuer": "Codeforces", "year": "2025" }
+    ],
+    "resumeFileName": "Karthik_Nair_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Karthik_Nair_Resume.pdf",
+    "resumeFileSize": "225 KB",
+    "resumeUpdated": "2026-08-01",
+    "placementStatus": "Placed",
+    "placedCompany": "Google India",
+    "placedPackage": "₹28.0 LPA",
+    "status": "Active"
+  },
+  {
+    "id": "stu_6",
+    "name": "Pooja Verma",
+    "email": "pooja.verma@jobsphere.com",
+    "phone": "+91 95678 90123",
+    "photo": "/images/students/student6.jpg",
+    "college": "MIT World Peace University",
+    "course": "B.Tech",
+    "branch": "Information Technology",
+    "graduationYear": 2026,
+    "cgpa": 7.95,
+    "percentage": 75.4,
+    "skills": ["QA Automation", "Selenium", "Java", "TestNG", "Postman", "Jira", "Git"],
+    "experience": "Quality Assurance Intern at QualiTest Services (3 months)",
+    "projects": [
+      {
+        "title": "E-Banking Regression Automation Suite",
+        "description": "Automated 200+ test scenarios reducing release regression time by 60%.",
+        "technologies": ["Selenium", "TestNG", "Java"]
+      }
+    ],
+    "certifications": [
+      { "name": "ISTQB Certified Tester Foundation Level", "issuer": "ISTQB", "year": "2025" }
+    ],
+    "resumeFileName": "Pooja_Verma_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Pooja_Verma_Resume.pdf",
+    "resumeFileSize": "165 KB",
+    "resumeUpdated": "2026-08-18",
+    "placementStatus": "Seeking Opportunity",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  },
+  {
+    "id": "stu_7",
+    "name": "Aditya Joshi",
+    "email": "aditya.joshi@jobsphere.com",
+    "phone": "+91 96789 01234",
+    "photo": "/images/students/student7.jpg",
+    "college": "Government College of Engineering",
+    "course": "B.Tech",
+    "branch": "Computer Science & Engineering",
+    "graduationYear": 2026,
+    "cgpa": 8.10,
+    "percentage": 77.8,
+    "skills": ["Full Stack", "MERN Stack", "React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
+    "experience": "Freelance Web Developer (1 year)",
+    "projects": [
+      {
+        "title": "Local Artisan Marketplace",
+        "description": "Full stack marketplace allowing artisans to list handicrafts and accept UPI payments.",
+        "technologies": ["React", "Express", "Node.js"]
+      }
+    ],
+    "certifications": [
+      { "name": "Full Stack Web Development Bootcamp", "issuer": "Udemy", "year": "2024" }
+    ],
+    "resumeFileName": "Aditya_Joshi_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Aditya_Joshi_Resume.pdf",
+    "resumeFileSize": "180 KB",
+    "resumeUpdated": "2026-08-25",
+    "placementStatus": "In Process",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  },
+  {
+    "id": "stu_8",
+    "name": "Divya Choudhary",
+    "email": "divya.choudhary@jobsphere.com",
+    "phone": "+91 97890 12345",
+    "photo": "/images/students/student8.jpg",
+    "college": "Sardar Patel Institute of Technology",
+    "course": "B.Tech",
+    "branch": "Artificial Intelligence & Data Science",
+    "graduationYear": 2026,
+    "cgpa": 8.70,
+    "percentage": 83.0,
+    "skills": ["Python", "Deep Learning", "TensorFlow", "OpenCV", "SQL", "Flask"],
+    "experience": "Research Intern at AI Lab SPIT (6 months)",
+    "projects": [
+      {
+        "title": "Retinal Disease Diagnostic Assistant",
+        "description": "Convolutional Neural Network classifying fundus images with 92% sensitivity.",
+        "technologies": ["PyTorch", "OpenCV", "Flask"]
+      }
+    ],
+    "certifications": [
+      { "name": "Deep Learning Specialization", "issuer": "DeepLearning.AI", "year": "2025" }
+    ],
+    "resumeFileName": "Divya_Choudhary_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Divya_Choudhary_Resume.pdf",
+    "resumeFileSize": "205 KB",
+    "resumeUpdated": "2026-08-12",
+    "placementStatus": "In Process",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  },
+  {
+    "id": "stu_9",
+    "name": "Manish Tiwari",
+    "email": "manish.tiwari@jobsphere.com",
+    "phone": "+91 98901 23456",
+    "photo": "/images/students/student9.jpg",
+    "college": "Cummins College of Engineering",
+    "course": "B.Tech",
+    "branch": "Computer Science & Engineering",
+    "graduationYear": 2026,
+    "cgpa": 8.55,
+    "percentage": 81.5,
+    "skills": ["Cybersecurity", "Networking", "Wireshark", "Linux", "Ethical Hacking", "Python"],
+    "experience": "Security Analyst Intern at Securitas Cyber (3 months)",
+    "projects": [
+      {
+        "title": "Automated Vulnerability Scanner",
+        "description": "Network scanning tool detecting exposed ports and outdated SSL certificates.",
+        "technologies": ["Python", "Nmap", "Bash"]
+      }
+    ],
+    "certifications": [
+      { "name": "CompTIA Security+", "issuer": "CompTIA", "year": "2025" }
+    ],
+    "resumeFileName": "Manish_Tiwari_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Manish_Tiwari_Resume.pdf",
+    "resumeFileSize": "190 KB",
+    "resumeUpdated": "2026-08-16",
+    "placementStatus": "Seeking Opportunity",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  },
+  {
+    "id": "stu_10",
+    "name": "Isha Agarwal",
+    "email": "isha.agarwal@jobsphere.com",
+    "phone": "+91 99012 34567",
+    "photo": "/images/students/student10.jpg",
+    "college": "Army Institute of Technology",
+    "course": "B.Tech",
+    "branch": "Information Technology",
+    "graduationYear": 2026,
+    "cgpa": 8.65,
+    "percentage": 82.3,
+    "skills": ["UI/UX Design", "Figma", "HTML", "CSS", "Design Systems", "Prototyping"],
+    "experience": "UI/UX Intern at CraftPixel Studio (Summer 2025)",
+    "projects": [
+      {
+        "title": "Hospital Management Patient App",
+        "description": "High fidelity iOS & Android mobile design system for tele-consultations.",
+        "technologies": ["Figma", "Design Systems"]
+      }
+    ],
+    "certifications": [
+      { "name": "Google UX Design Professional Certificate", "issuer": "Google", "year": "2025" }
+    ],
+    "resumeFileName": "Isha_Agarwal_Resume.pdf",
+    "resumeUrl": "/documents/sample-resumes/Isha_Agarwal_Resume.pdf",
+    "resumeFileSize": "240 KB",
+    "resumeUpdated": "2026-08-27",
+    "placementStatus": "In Process",
+    "placedCompany": null,
+    "placedPackage": null,
+    "status": "Active"
+  }
+]

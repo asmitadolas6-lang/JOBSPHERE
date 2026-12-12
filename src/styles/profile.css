@@ -1,0 +1,640 @@
+/* ===================================================
+   JOBSPHERE PROFESSIONAL STUDENT CAREER PROFILE STYLES
+   Inspired by LinkedIn & WorkIndia Design Systems
+   Palette: Navy #0A1F44 | White #FFFFFF | Light Grey #F1F5F9 | Red #E63946
+   =================================================== */
+
+.profile-page-wrapper {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem 1rem;
+}
+
+/* TWO COLUMN RESPONSIVE GRID */
+.profile-grid-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .profile-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* SECTION CARDS COMMON STYLING */
+.profile-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(10, 31, 68, 0.04);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.profile-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 4px 12px rgba(10, 31, 68, 0.06);
+}
+
+.profile-card-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.profile-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0A1F44;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.profile-card-title svg {
+  color: #0A1F44;
+}
+
+.profile-card-body {
+  padding: 1.5rem;
+}
+
+/* ===================================================
+   LINKEDIN-INSPIRED INTRODUCTION HERO CARD
+   =================================================== */
+.profile-intro-card {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(10, 31, 68, 0.05);
+}
+
+/* Navy Geometric Header Banner */
+.profile-cover-banner {
+  height: 150px;
+  background: linear-gradient(135deg, #0A1F44 0%, #162C5B 55%, #0A1F44 100%);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid #E63946;
+}
+
+.profile-cover-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image: radial-gradient(#FFFFFF 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
+.profile-cover-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  background: rgba(10, 31, 68, 0.85);
+  backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgba(230, 57, 70, 0.4);
+}
+
+/* Avatar Section overlapping banner */
+.profile-intro-header {
+  padding: 0 1.5rem;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: -65px;
+}
+
+.profile-avatar-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  border: 4px solid #FFFFFF;
+  background: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(10, 31, 68, 0.12);
+  flex-shrink: 0;
+}
+
+.profile-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-avatar-change-btn {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #0A1F44;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #FFFFFF;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background var(--transition-fast);
+}
+
+.profile-avatar-change-btn:hover {
+  background: #E63946;
+  transform: scale(1.08);
+}
+
+.profile-intro-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.profile-intro-content {
+  padding: 1.25rem 1.5rem 1.5rem 1.5rem;
+}
+
+.profile-name-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.profile-student-name {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #0A1F44;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.profile-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.profile-career-headline {
+  font-size: 1.05rem;
+  color: #374151;
+  font-weight: 500;
+  margin-top: 0.35rem;
+  line-height: 1.45;
+}
+
+/* College & Location Meta Row */
+.profile-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #F1F5F9;
+  font-size: 0.875rem;
+  color: #4B5563;
+}
+
+.profile-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.profile-meta-item svg {
+  color: #0A1F44;
+}
+
+/* Status Badges */
+.status-pill-seeking {
+  background: #FFF1F2;
+  color: #E63946;
+  border: 1px solid #FECDD3;
+  font-weight: 700;
+  padding: 0.25rem 0.8rem;
+  border-radius: var(--radius-full);
+  font-size: 0.775rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-pill-seeking::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  background: #E63946;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.25);
+}
+
+.status-pill-placed {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.775rem;
+}
+
+/* ===================================================
+   PROFILE COMPLETENESS WIDGET (SIDEBAR)
+   =================================================== */
+.profile-completeness-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(10, 31, 68, 0.04);
+}
+
+.completeness-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.completeness-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0A1F44;
+  margin: 0;
+}
+
+.completeness-percentage {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0A1F44;
+}
+
+.completeness-percentage.high {
+  color: #10B981;
+}
+
+.completeness-percentage.medium {
+  color: #F59E0B;
+}
+
+.completeness-percentage.low {
+  color: #E63946;
+}
+
+.completeness-track {
+  width: 100%;
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.completeness-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0A1F44 0%, #1E4ED8 60%, #10B981 100%);
+  border-radius: var(--radius-full);
+  transition: width 400ms ease;
+}
+
+.completeness-tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.completeness-tip-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background: #F8FAFC;
+  border-radius: var(--radius-md);
+  font-size: 0.825rem;
+  color: #374151;
+  transition: background var(--transition-fast);
+}
+
+.completeness-tip-item:hover {
+  background: #F1F5F9;
+}
+
+.completeness-tip-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ===================================================
+   STRUCTURED SECTION ITEMS (EXPERIENCE, EDUCATION, PROJECTS)
+   =================================================== */
+.timeline-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #F1F5F9;
+  position: relative;
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.timeline-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  color: #0A1F44;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.timeline-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.timeline-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.timeline-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0A1F44;
+  margin: 0;
+}
+
+.timeline-subheading {
+  font-size: 0.925rem;
+  font-weight: 600;
+  color: #1E4ED8;
+  margin-top: 0.15rem;
+}
+
+.timeline-date-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  color: #6B7280;
+  margin-top: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.timeline-description {
+  font-size: 0.9rem;
+  color: #4B5563;
+  line-height: 1.55;
+  margin-top: 0.5rem;
+  white-space: pre-line;
+}
+
+.timeline-actions {
+  display: flex;
+  gap: 0.35rem;
+  opacity: 0.85;
+}
+
+.timeline-item:hover .timeline-actions {
+  opacity: 1;
+}
+
+.item-action-btn {
+  background: none;
+  border: none;
+  padding: 0.35rem;
+  border-radius: var(--radius-sm);
+  color: #64748B;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item-action-btn:hover {
+  background: #F1F5F9;
+  color: #0A1F44;
+}
+
+.item-action-btn.delete-btn:hover {
+  background: #FEE2E2;
+  color: #E63946;
+}
+
+/* ===================================================
+   SKILLS SECTION STYLING (CHIPS WITH PROFICIENCY)
+   =================================================== */
+.skills-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.skill-tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #0A1F44;
+  transition: all var(--transition-fast);
+}
+
+.skill-tag-chip:hover {
+  border-color: #0A1F44;
+  background: #EFF6FF;
+}
+
+.skill-tag-remove-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #94A3B8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast);
+}
+
+.skill-tag-remove-btn:hover {
+  color: #E63946;
+}
+
+.skill-quick-add-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 420px;
+}
+
+/* ===================================================
+   REAL APPLICATION & INTERVIEW ACTIVITY WIDGET
+   =================================================== */
+.activity-card-item {
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+  margin-bottom: 0.75rem;
+  transition: all var(--transition-fast);
+}
+
+.activity-card-item:hover {
+  border-color: #CBD5E1;
+  background: #FFFFFF;
+}
+
+.activity-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.activity-job-title {
+  font-size: 0.925rem;
+  font-weight: 700;
+  color: #0A1F44;
+  margin: 0;
+}
+
+.activity-company {
+  font-size: 0.825rem;
+  color: #4B5563;
+}
+
+/* ===================================================
+   RESUME PREVIEW & MANAGEMENT CARD
+   =================================================== */
+.resume-display-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.resume-file-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 240px;
+}
+
+.resume-pdf-icon-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: #FEE2E2;
+  color: #E63946;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* PDF Preview Modal */
+.pdf-preview-modal-body {
+  width: 100%;
+  height: 600px;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #525659;
+}
+
+.pdf-preview-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ===================================================
+   EDIT MODALS & INLINE FORMS
+   =================================================== */
+.profile-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.profile-empty-state-box {
+  text-align: center;
+  padding: 2.25rem 1rem;
+  background: #F8FAFC;
+  border: 1px dashed #CBD5E1;
+  border-radius: var(--radius-lg);
+  color: #64748B;
+}
+
+.profile-empty-state-box p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
